@@ -1,0 +1,10 @@
+{
+  "name": "maths4ml-cm0",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "start": "slidev",
+    "export": "slidev export"
+  }
+}

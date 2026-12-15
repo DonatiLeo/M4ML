@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Outils Mathématiques pour le Machine Learning — M1 MIAGE</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f8fafc;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #64748b;
+        --accent: #3f51b5;
+        --wave: #ddeaf6;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f172a;
+          --surface: #1e293b;
+          --border: #334155;
+          --text: #f8fafc;
+          --muted: #94a3b8;
+          --accent: #818cf8;
+          --wave: #172554;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      header {
+        background: var(--wave);
+        padding: 2.5rem 2rem;
+        border-bottom: 1px solid var(--border);
+      }
+      .container {
+        max-width: 960px;
+        margin: 0 auto;
+        width: 100%;
+      }
+      .logos {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+      }
+      .logos img {
+        height: 40px;
+        width: auto;
+        object-fit: contain;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 2rem;
+      }
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+      main {
+        flex: 1;
+        padding: 2.5rem 2rem;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.25rem;
+      }
+      .card {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.4rem;
+        transition: transform 0.15s ease, border-color 0.15s ease;
+      }
+      .card:hover {
+        transform: translateY(-2px);
+        border-color: var(--accent);
+      }
+      .badge {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 700;
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        margin-bottom: 0.45rem;
+      }
+      .card h2 {
+        margin: 0 0 0.45rem;
+        font-size: 1.15rem;
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+        line-height: 1.45;
+      }
+      footer {
+        padding: 1.25rem 2rem;
+        border-top: 1px solid var(--border);
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logos">
+          <img src="./assets/logo-uca-ds4h.png" alt="Université Côte d'Azur · DS4H" />
+          <img src="./assets/logo-miage-nice.jpg" alt="MIAGE Nice" />
+        </div>
+        <h1>Outils Mathématiques pour le Machine Learning</h1>
+        <p class="subtitle">M1 MIAGE · DS4H · Université Côte d'Azur — Leombattista Donati</p>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <div class="grid">
+          <a class="card" href="./CM0/">
+            <span class="badge">CM0</span>
+            <h2>Présentation du cours</h2>
+            <p>Objectifs, organisation du module, contrôle continu et outils numériques (R &amp; Python).</p>
+          </a>
+          <a class="card" href="./CM1/">
+            <span class="badge">CM1</span>
+            <h2>Outils probabilistes</h2>
+            <p>Espaces probabilisés, variables aléatoires discrètes et continues, vecteurs aléatoires et convergences.</p>
+          </a>
+          <a class="card" href="./CM2/">
+            <span class="badge">CM2</span>
+            <h2>Statistiques inférentielles</h2>
+            <p>Estimations ponctuelles et par intervalle de confiance, tests d'hypothèses paramétriques et non paramétriques.</p>
+          </a>
+          <a class="card" href="./CM3/">
+            <span class="badge">CM3</span>
+            <h2>Analyse de Données Multivariées</h2>
+            <p>Statistiques multivariées, Analyse en Composantes Principales (ACP) et régression linéaire / logistique.</p>
+          </a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      Leombattista Donati · leo.donati@univ-cotedazur.fr · Supports Slidev
+    </footer>
+  </body>
+</html>

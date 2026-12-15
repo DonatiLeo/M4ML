@@ -1,0 +1,20 @@
+{
+  "name": "maths4ml-site",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "CM0",
+    "CM1",
+    "CM2",
+    "CM3"
+  ],
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "npx vite preview --outDir dist --port 4173"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^51.0.0",
+    "vue": "^3.5.0"
+  }
+}
