@@ -92,12 +92,13 @@ Elles correspondent aux opérations usuelles sur les ensembles.
 
 - $A$ <strong>n'est pas réalisé</strong> : c'est l'événement contraire de $A$ : il est réalisé ssi l'événement $A$ n'est pas réalisé. Du point de vue de l'ensemble, c'est le <strong>complémentaire</strong> de A noté $\overline{A}$, c'est à dire $\Omega$ privé de tous les éléments de $A$ noté $\Omega - A$ ou encore $\Omega\setminus A$.
 - <strong>$A$ ou $B$ est réalisé</strong> ssi l'un au moins des événements $A$ ou $B$ est réalisé.  C'est  <strong>l'union</strong> de $A$ et $B$, $A \cup B$, défini par 
-
   $$
   A \cup B = \{ x, x \in A \text{ ou } x \in B \}
   $$
-
-- <strong>$A$ et $B$ sont réalisés</strong> ssi les deux événements $A$ et $B$ sont réalisés simultanément.  C'est  <strong>l'intersection</strong> de $A$ et $B$, $A \cap B$
+- <strong>$A$ et $B$ sont réalisés</strong> ssi les deux événements $A$ et $B$ sont réalisés <strong>simultanément</strong>.  C'est  <strong>l'intersection</strong> de $A$ et $B$, $A \cap B$ défini par :
+  $$
+  A \cap B = \{ x, x \in A \text{ et } x \in B \}
+  $$
 
 ---
 title: "Tribu"
@@ -156,11 +157,11 @@ On appelle espace probabilisable le couple $(\Omega, \cal C)$ où $\cal C$ est u
 </div>
 
 ---
-title: "Expérience aléatoire et événements"
-level: 3
+title: "Système complet d'événements"
+level: 2
 ---
 
-# Expérience aléatoire et événements
+# Système complet d'événements
 
 <div class="block-defn">
 <div class="block-title">Définition</div>
@@ -168,30 +169,25 @@ level: 3
 Soit $(\Omega, \cal C)$ un espace probabilisable ;
 
 - deux événements $A, B\in \cal C$ sont <span class="text-red"><strong>incompatibles</strong></span> si $A$ et $B$ sont disjoints : 
+
 $$
 A \cap B = \emptyset
 $$
 
 - Une famille $(A_1, A_2, \ldots A_n)$ d'éléments de $\cal C$ forme un <span class="text-red"><strong>système complet d'événements</strong></span> s'ils forment une partition de $\Omega$  
+
 $$
-\left\{ \begin{array}{cccc}  \forall i,j \in [[1, n]] &  (i\neq j)  & \Rightarrow & A_i \cap A_j = \emptyset \\  \bigcup_{k=1}^n A_k & =  &   \Omega \end{array} \right.
+\left\{ \begin{array}{ccccl}  \forall i,j \in [[1, n]] &  (i\neq j)  & \Rightarrow & A_i \cap A_j = \emptyset & \text {(deux à deux incompatibles)} \\  
+& \bigcup_{k=1}^n A_k & =  &   \Omega & \text {(l'union recouvre l'univers)} \\ \end{array} 
+\right.
 $$
 
 </div>
 
----
-title: "Espace probabilisé"
-level: 2
-class: section-slide
----
-
-<div class="section-kicker">1. Espace probabilisé</div>
-
-# Espace probabilisé
 
 ---
 title: "Probabilité"
-level: 3
+level: 2
 ---
 
 # Probabilité
@@ -206,11 +202,11 @@ survienne"), en respectant certaines règles :
 3. Si $A$ et $B$ sont deux événements disjoints, c'est-à-dire $A \cap B= \emptyset$, alors la chance que $A$ arrive ou que $B$ arrive est la somme de leurs chances respectives.
 
 ---
-title: "Définition d'une probabilité"
+title: "Espace probabilisé"
 level: 3
 ---
 
-# Définition d'une probabilité
+# Espace probabilisé
 
 <div class="block-defn">
 <div class="block-title">Définition</div>
@@ -222,6 +218,10 @@ On appelle <span class="text-red"><strong>probabilité</strong></span> sur  $(\O
 $$
 P (\bigcup_ {k\in\mathbb{N} } A_k) = \sum_{k\in\mathbb{N} }P(A_k)
 $$
+</div>
+
+<div class="block-defn">
+<div class="block-title">Défintion d'espace probabilisé</div>
 
 On dit que le triplet $(\Omega, {\cal C}, P)$ est un <span class="text-red"><strong>espace probabilisé</strong></span>.
 
@@ -237,11 +237,13 @@ level: 3
 <div class="block-prop">
 <div class="block-title">Proposition</div>
 
+Dans un espace probabilisé $(\Omega, {\cal C}, P)$ on a :
+
 1. $P(\emptyset)=0$
 2. $P(\overline{A}) = 1 - P(A)$
 3. Si $A \subset B$, alors : $P(A) \leq P(B)$
 4. $P(A\cup B) = P(A) + P(B) - P(A \cap B)$.
-5. Théorème des probabilités totales : si $B_k$ est un système complet d'événements, alors 
+5. Théorème des <strong>probabilités totales</strong> : si $B_k$ est un système complet d'événements, alors 
 $$
 \forall A\in {\cal C}, \ P(A) = \sum_k P(A\cap B_k)
 $$
@@ -249,11 +251,11 @@ $$
 </div>
 
 ---
-title: "Espace probabilisé"
+title: "Remarques"
 level: 3
 ---
 
-# Espace probabilisé
+# Remarques
 
 <div class="block-defn">
 <div class="block-title">Remarques</div>
@@ -263,19 +265,10 @@ level: 3
 
 </div>
 
+
 ---
 title: "Probabilité conditionnelle"
 level: 2
-class: section-slide
----
-
-<div class="section-kicker">1. Espace probabilisé</div>
-
-# Probabilité conditionnelle
-
----
-title: "Probabilité conditionnelle"
-level: 3
 ---
 
 # Probabilité conditionnelle
@@ -318,7 +311,11 @@ level: 3
 # Formule de Bayes
 
 <div class="block-defn">
-<div class="block-title">$(B_k)_{k=1\ldots n}$ est un système complet d'événements</div>
+<div class="block-title">
+
+Si $(B_k)_{k=1\ldots n}$ est un système complet d'événements
+
+</div>
 
 On peut écrire le <span class="text-red"><strong>théorème des propriétés totales</strong></span>  :
 
@@ -337,15 +334,6 @@ $$
 
 </div>
 
----
-title: "Indépendance de deux événements"
-level: 2
-class: section-slide
----
-
-<div class="section-kicker">1. Espace probabilisé</div>
-
-# Indépendance de deux événements
 
 ---
 title: "Indépendance de deux événements"
@@ -373,8 +361,9 @@ Autrement dit, le fait que l'événement $B$ ait eu lieu ne change pas les chanc
 1. si $A$ est indépendant de $B$ alors $B$ est indépendant de $A$
 2. $A$ et $B$ sont indépendants si et seulement si  
 $$
-P(A \cap B) = P(A)P(B)
+P(A \cap B) = P(A)\times P(B)
 $$
+3. si $A$ est indépendant de $B$ alors $A$ est indépendant de $\overline B$
 
 </div>
 
