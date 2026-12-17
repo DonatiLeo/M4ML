@@ -20,8 +20,6 @@ title: "Espace probabilisé"
 level: 1
 ---
 
-# Outils probabilistes
-
 <div class="agenda-grid">
   <div class="agenda-left">
     <p>Partie 1 : Outils probabilistes</p>
@@ -33,35 +31,11 @@ level: 1
   </div>
 </div>
 
----
-title: "Espace probabilisé"
-level: 3
----
 
-# Espace probabilisé
-
-<div class="ppt-cols-equal">
-<div>
-
-</div>
-<div>
-
-</div>
-</div>
-
----
-title: "Expérience aléatoire et événements"
-level: 2
-class: section-slide
----
-
-<div class="section-kicker">1. Espace probabilisé</div>
-
-# Expérience aléatoire et événements
 
 ---
 title: "Expérience aléatoire"
-level: 3
+level: 2
 ---
 
 # Expérience aléatoire
@@ -85,7 +59,7 @@ L'univers $\Omega$ (ou univers des possibles) est l'ensemble qui contient tous l
 
 ---
 title: "Evénement"
-level: 3
+level: 2
 ---
 
 # Evénement
@@ -101,9 +75,9 @@ $A \subset \Omega$.
 <div class="block-defn">
 <div class="block-title">Types d'événements</div>
 
-Un <strong>événement  élémentaire</strong> est composé d'un seul résultat possible : $A = \lbrace a \rbrace$ avec $a \in \Omega$. C'est un singleton.<br>
-$\Omega$ est un événement, c'est <strong>l'événement certain</strong>. <br>
-$\emptyset$ est un événement, c'est <strong>l'événement impossible</strong>.
+- Un <strong>événement  élémentaire</strong> est composé d'un seul résultat possible : $A = \lbrace a \rbrace$ avec $a \in \Omega$. C'est un singleton.<br>
+-  $\Omega$ est un événement, c'est <strong>l'événement certain</strong>. <br>
+- $\emptyset$ est un événement, c'est <strong>l'événement impossible</strong>.
 
 </div>
 
@@ -116,13 +90,18 @@ level: 3
 
 Elles correspondent aux opérations usuelles sur les ensembles.
 
-- $A$ <strong>n'est pas réalisé</strong> : c'est l'événement contraire de $A$, il est réalisé ssi l'événement $A$ n'est pas réalisé. Du point de vue de l'ensemble, c'est le complémentaire de A noté $\overline{A}$, c'est à dire $\Omega$ privé de tous les éléments de $A$ noté$\Omega - A$ ou encore $\Omega\setminus A$.
-- <strong>$A$ ou $B$ est réalisé</strong> ssi l'un au moins des événements $A$ ou $B$ est réalisé.  C'est  l'union de $A$ et $B$, $A \cup B$, définie par $\lbrace x, x \in A \mbox{ ou } x \in B \rbrace$
-- <strong>$A$ et $B$ sont réalisés</strong> ssi les deux événements $A$ et $B$ sont réalisés simultanément.  C'est  l'intersection de $A$ et $B$, $A \cap B$
+- $A$ <strong>n'est pas réalisé</strong> : c'est l'événement contraire de $A$ : il est réalisé ssi l'événement $A$ n'est pas réalisé. Du point de vue de l'ensemble, c'est le <strong>complémentaire</strong> de A noté $\overline{A}$, c'est à dire $\Omega$ privé de tous les éléments de $A$ noté $\Omega - A$ ou encore $\Omega\setminus A$.
+- <strong>$A$ ou $B$ est réalisé</strong> ssi l'un au moins des événements $A$ ou $B$ est réalisé.  C'est  <strong>l'union</strong> de $A$ et $B$, $A \cup B$, défini par 
+
+  $$
+  A \cup B = \{ x, x \in A \text{ ou } x \in B \}
+  $$
+
+- <strong>$A$ et $B$ sont réalisés</strong> ssi les deux événements $A$ et $B$ sont réalisés simultanément.  C'est  <strong>l'intersection</strong> de $A$ et $B$, $A \cap B$
 
 ---
 title: "Tribu"
-level: 3
+level: 2
 ---
 
 # Tribu
@@ -164,7 +143,7 @@ $$
 
 ---
 title: "Espace probabilisable"
-level: 3
+level: 2
 ---
 
 # Espace probabilisable
